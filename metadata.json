@@ -1,0 +1,6 @@
+{
+  "name": "Metric Capture",
+  "description": "Guided, metric artifact photogrammetry with the calibrated A-H mat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
